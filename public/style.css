@@ -1,0 +1,15 @@
+body { 
+    font-family: 'Inter', sans-serif; 
+}
+
+/* Custom scrollbar untuk chat box biar gak kaku */
+#chat-box::-webkit-scrollbar { 
+    width: 6px; 
+}
+#chat-box::-webkit-scrollbar-track { 
+    background: transparent; 
+}
+#chat-box::-webkit-scrollbar-thumb { 
+    background-color: #3f3f46; 
+    border-radius: 10px; 
+}
